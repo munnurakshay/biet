@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research & Innovation | BIET</title>
+    
+    <!-- Core CSS Files -->
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/typography.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    
+    <!-- Component CSS Files -->
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    
+    <style>
+        .page-header {
+            padding: 140px 24px 50px 24px;
+            background: linear-gradient(to bottom, #f1f5f9, #ffffff);
+            text-align: center;
+        }
+
+        .page-header .display-title {
+            font-size: clamp(2rem, 4vw, 3rem) !important;
+        }
+
+        .research-container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 40px 24px 100px 24px;
+        }
+
+        .research-block {
+            background-color: var(--bg-secondary);
+            border: var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 50px;
+            margin-bottom: 50px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .research-block h2 {
+            font-size: 1.8rem;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--brand-primary);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .research-block p, .research-block li {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: var(--text-medium);
+            margin-bottom: 12px;
+        }
+
+        .research-block ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            margin-top: 15px;
+        }
+
+        .focus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 30px;
+        }
+
+        .focus-card {
+            background-color: #ffffff;
+            border: 1px solid rgba(0,0,0,0.06);
+            border-radius: var(--radius-md);
+            padding: 30px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .focus-card h4 {
+            color: var(--brand-primary);
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Utility Top Bar -->
+    <div class="top-utility-bar">
+        <div class="utility-container">
+            <div class="utility-left">
+                <span>Research & Development Cell</span>
+                <span class="divider">|</span>
+                <span>Phone: 08414 - 252313</span>
+                <span class="divider">|</span>
+                <span>Email: info@biet.ac.in</span>
+            </div>
+            <div class="utility-right">
+                <a href="contact.html" class="btn-utility">Contact R&D Cell</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Main Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="assets/images/biet_logo.png" alt="BIET Crest" class="crest-logo">
+                <div class="logo-text">
+                    BHARAT <span class="logo-subtext">Institute of Engineering and Technology</span>
+                </div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+                <li><a href="departments.html" class="nav-link">Departments</a></li>
+                <li><a href="placements.html" class="nav-link">Placements</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 3. Header -->
+    <header class="page-header">
+        <h1 class="display-title reveal">Research & Development.</h1>
+        <p class="subtitle reveal delay-1" style="max-width: 650px; margin: 15px auto 0 auto; font-size: 1.05rem;">
+            Advancing technical knowledge through cutting-edge laboratories, funded research projects, and expert scientific leadership.
+        </p>
+    </header>
+
+    <!-- 4. Main Container -->
+    <main class="research-container">
+        
+        <!-- R&D Overview -->
+        <section class="research-block reveal">
+            <h2>R&D Vision & Objectives</h2>
+            <p>The Research and Development (R&D) Cell at BIET acts as a premier incubator for high-end technical inquiry, patent filings, and collaborative industrial solutions. Guided by eminent scientists and senior defense researchers, our laboratories support both faculty and undergraduate students in conducting application-oriented investigations.</p>
+            
+            <div class="focus-grid">
+                <div class="focus-card">
+                    <h4>Core Research Domains</h4>
+                    <p>Artificial Intelligence, Machine Learning, Embedded Systems, VLSI Architecture, Renewable Energy Grids, and Advanced Materials.</p>
+                </div>
+                <div class="focus-card">
+                    <h4>Incubation & Startup Support</h4>
+                    <p>Active mentoring and prototyping grants to help students transform research papers and technical projects into market-ready ventures.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Funded Projects & Collaborations -->
+        <section class="research-block reveal">
+            <h2>Sponsored Research & Industry Partnerships</h2>
+            <p>BIET maintains strong collaborative ties with premier national scientific bodies, government laboratories, and corporate engineering enterprises:</p>
+            <ul>
+                <li><b>Defense & Aerospace Research:</b> Special investigation initiatives mentored by former Directors of DRDL and premier R&D establishments.</li>
+                <li><b>Institutional Innovation Council (IIC):</b> Ministry of Education-backed council promoting innovation ecosystems, intellectual property rights (IPR) workshops, and ideation bootcamps.</li>
+                <li><b>Faculty Publication Grants:</b> Financial incentives and institutional support encouraging peer-reviewed publications in Scopus and SCI-indexed journals.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="premium-footer">
+    <div class="footer-container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2 class="footer-logo">BIET<span>.</span></h2>
+                <p class="footer-desc">Empowering the next generation of engineers, innovators, and leaders through autonomous academic rigor and research.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Academics</h3>
+                <ul>
+                    <li><a href="departments.html">Computer Science</a></li>
+                    <li><a href="departments.html">Electronics</a></li>
+                    <li><a href="departments.html">Electrical & Mech</a></li>
+                    <li><a href="examinations.html">Exam Regulations</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About BIET</a></li>
+                    <li><a href="admissions.html">Admissions Portal</a></li>
+                    <li><a href="placements.html">Placement Records</a></li>
+                    <li><a href="contact.html">Campus Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li>Location: Mangalpalle, Ibrahimpatnam, Hyderabad - 501510</li>
+                    <li>Phone: 08414 - 252313</li>
+                    <li>Email: info@biet.ac.in</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bharat Institute of Engineering and Technology. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+    <!-- Script for Scroll Animations -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

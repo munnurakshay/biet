@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Departments | BIET</title>
+    
+    <!-- Core CSS Files -->
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/typography.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    
+    <!-- Component CSS Files -->
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    
+    <style>
+        /* Page Header */
+        .page-header {
+            padding: 160px 24px 60px 24px;
+            background: linear-gradient(to bottom, #f1f5f9, #ffffff);
+            text-align: center;
+        }
+
+        /* Departments Main Layout */
+        .departments-container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 40px 24px 100px 24px;
+        }
+
+        /* Department Detailed Row */
+        .dept-detail-card {
+            background-color: var(--bg-secondary);
+            border: var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 60px;
+            margin-bottom: 50px;
+            box-shadow: var(--shadow-sm);
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 50px;
+            align-items: center;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .dept-detail-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        @media (max-width: 968px) {
+            .dept-detail-card {
+                grid-template-columns: 1fr;
+                padding: 30px;
+            }
+        }
+
+        .dept-detail-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: var(--radius-md);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .dept-info h2 {
+            font-size: 2.2rem;
+            margin-bottom: 16px;
+            color: var(--text-dark);
+        }
+
+        .dept-info p {
+            margin-bottom: 24px;
+            line-height: 1.7;
+            font-size: 1.05rem;
+        }
+
+        .dept-highlights {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .highlight-badge {
+            background-color: rgba(140, 21, 21, 0.08);
+            color: var(--brand-primary);
+            padding: 6px 16px;
+            border-radius: var(--radius-pill);
+            font-weight: 700;
+            font-size: 0.85rem;
+        }
+
+        .dept-action-btn {
+            background-color: var(--brand-primary);
+            color: #ffffff;
+            padding: 12px 28px;
+            border-radius: var(--radius-pill);
+            font-weight: 700;
+            font-size: 0.95rem;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(140, 21, 21, 0.3);
+        }
+
+        .dept-action-btn:hover {
+            background-color: var(--brand-secondary);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(140, 21, 21, 0.4);
+        }
+        /* Fix: Scale down the giant header title */
+        .page-header .display-title {
+            font-size: clamp(2rem, 4vw, 3rem) !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Utility Top Bar -->
+    <div class="top-utility-bar">
+        <div class="utility-container">
+            <div class="utility-left">
+                <span>Admission 2026-27</span>
+                <span class="divider">|</span>
+                <span>📞 08414 - 252313</span>
+                <span class="divider">|</span>
+                <span>✉ info@biet.ac.in</span>
+                <span class="divider">|</span>
+                <!-- Fixed <bold> to <b> -->
+                <span>TS EAPCET / ECET / ICET :<b>BIET</b></span>
+                <span class="divider">|</span>
+                <span>TS PGECET :<b>BIET1</b></span>
+            </div>
+            <div class="utility-right">
+                <a href="payments.html" class="btn-utility">PAY FEES ONLINE</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Clean Main Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="assets/images/biet_logo.png" alt="BIET Crest" class="crest-logo">
+                <div class="logo-text">
+                    BHARAT <span class="logo-subtext">Institute of Engineering and Technology</span>
+                </div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+                <li><a href="departments.html" class="nav-link" style="color: var(--brand-primary);">Departments</a></li>
+                <li><a href="placements.html" class="nav-link">Placements</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 3. Page Header -->
+    <header class="page-header">
+        <h1 class="display-title reveal" style="font-size: clamp(2.5rem, 6vw, 4rem);">Academic Departments.</h1>
+        <p class="subtitle reveal delay-1" style="max-width: 700px; margin: 20px auto 0 auto;">
+            Rigorous engineering curricula combined with hands-on research labs and real-world project development.
+        </p>
+    </header>
+
+    <!-- 4. Departments Detailed Container -->
+    <main class="departments-container">
+        
+        <!-- CSE Department -->
+        <div id="cse" class="dept-detail-card reveal">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsYBgJyX32dFPH8zWDXqjMB9wOawJ0hT9saQTSZj80FA&s=10" alt="Computer Science Lab" class="dept-detail-img">
+            <div class="dept-info">
+                <h2>Computer Science & Engineering</h2>
+                <p>
+                    The Department of Computer Science & Engineering focuses on foundational theory, software architecture, Artificial Intelligence, and scalable web systems. Students gain direct experience through hackathons, cloud computing environments, and advanced machine learning labs.
+                </p>
+                <div class="dept-highlights">
+                    <span class="highlight-badge">Artificial Intelligence</span>
+                    <span class="highlight-badge">Cloud Systems</span>
+                    <span class="highlight-badge">Full-Stack Development</span>
+                </div>
+                <a href="admissions.html" class="dept-action-btn">Apply to CSE</a>
+            </div>
+        </div>
+
+        <!-- ECE Department -->
+        <div id="ece" class="dept-detail-card reveal">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCsBMx1sTCQ-P1kdpcjzNAtI9GqyF2_AuLRiTbGNxi8g&s=10" alt="Electronics Lab" class="dept-detail-img">
+            <div class="dept-info">
+                <h2>Electronics & Communication</h2>
+                <p>
+                    Explore the intersection of hardware and software through VLSI design, embedded systems, Internet of Things (IoT), and modern wireless telecommunications architecture using cutting-edge diagnostic equipment.
+                </p>
+                <div class="dept-highlights">
+                    <span class="highlight-badge">VLSI Design</span>
+                    <span class="highlight-badge">IoT Systems</span>
+                    <span class="highlight-badge">Embedded Networks</span>
+                </div>
+                <a href="admissions.html" class="dept-action-btn">Apply to ECE</a>
+            </div>
+        </div>
+
+        <!-- Mechanical / EEE Department -->
+        <div id="eee" class="dept-detail-card reveal">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6GTdzbphNGxKi76Jdp7rzYQkmGOQ4xlw8Sa76v-y1WA&s=10" alt="Mechanical Laboratory" class="dept-detail-img">
+            <div class="dept-info">
+                <h2>Electrical & Mechanical Engineering</h2>
+                <p>
+                    Combining power systems, renewable energy grids, automated robotics, and advanced manufacturing systems. Students design sustainable engineering solutions for tomorrow's smart infrastructure.
+                </p>
+                <div class="dept-highlights">
+                    <span class="highlight-badge">Smart Power Grids</span>
+                    <span class="highlight-badge">Robotics & Automation</span>
+                    <span class="highlight-badge">Renewable Energy</span>
+                </div>
+                <a href="admissions.html" class="dept-action-btn">Apply to EEE / Mech</a>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="premium-footer">
+    <div class="footer-container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2 class="footer-logo">BIET<span>.</span></h2>
+                <p class="footer-desc">Empowering the next generation of engineers, innovators, and leaders through autonomous academic rigor and research.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Academics</h3>
+                <ul>
+                    <li><a href="departments.html">Computer Science</a></li>
+                    <li><a href="departments.html">Electronics</a></li>
+                    <li><a href="departments.html">Electrical & Mech</a></li>
+                    <li><a href="examinations.html">Exam Regulations</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About BIET</a></li>
+                    <li><a href="admissions.html">Admissions Portal</a></li>
+                    <li><a href="placements.html">Placement Records</a></li>
+                    <li><a href="contact.html">Campus Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li>Location: Mangalpalle, Ibrahimpatnam, Hyderabad - 501510</li>
+                    <li>Phone: 08414 - 252313</li>
+                    <li>Email: info@biet.ac.in</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bharat Institute of Engineering and Technology. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+    <!-- Script for Scroll Animations -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

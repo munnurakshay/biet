@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | BIET Hyderabad</title>
+    
+    <!-- Core CSS Files -->
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/typography.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    
+    <!-- Component CSS Files -->
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    
+    <style>
+        .page-header {
+            padding: 140px 24px 50px 24px;
+            background: linear-gradient(to bottom, #f1f5f9, #ffffff);
+            text-align: center;
+        }
+
+        .page-header .display-title {
+            font-size: clamp(2rem, 4vw, 3rem) !important;
+        }
+
+        .contact-container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 40px 24px 100px 24px;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 50px;
+            align-items: start;
+        }
+
+        @media (max-width: 968px) {
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Contact Info Cards */
+        .contact-info-card {
+            background-color: var(--bg-secondary);
+            border: var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .contact-info-card h3 {
+            font-size: 1.6rem;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+        }
+
+        .contact-item {
+            margin-bottom: 24px;
+        }
+
+        .contact-item h4 {
+            font-size: 1.05rem;
+            color: var(--brand-primary);
+            margin-bottom: 6px;
+        }
+
+        .contact-item p {
+            font-size: 1rem;
+            color: var(--text-medium);
+            line-height: 1.6;
+        }
+
+        /* Form Card */
+        .contact-form-card {
+            background-color: var(--bg-secondary);
+            border: var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            box-shadow: var(--shadow-md);
+        }
+
+        .contact-form-card h3 {
+            font-size: 1.6rem;
+            color: var(--text-dark);
+            margin-bottom: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 14px 18px;
+            background-color: #ffffff;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: var(--radius-sm);
+            font-family: var(--font-main);
+            font-size: 1rem;
+            color: var(--text-dark);
+            transition: all 0.3s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--brand-primary);
+            box-shadow: 0 0 0 3px rgba(140, 21, 21, 0.1);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            height: 130px;
+        }
+
+        .form-submit-btn {
+            width: 100%;
+            background-color: var(--brand-primary);
+            color: #ffffff;
+            padding: 16px;
+            border-radius: var(--radius-pill);
+            font-weight: 700;
+            font-size: 1.05rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(140, 21, 21, 0.3);
+            margin-top: 10px;
+            border: none;
+        }
+
+        .form-submit-btn:hover {
+            background-color: var(--brand-secondary);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(140, 21, 21, 0.4);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Utility Top Bar -->
+    <div class="top-utility-bar">
+        <div class="utility-container">
+             <div class="utility-left">
+                <span>Admission 2026-27</span>
+                <span class="divider">|</span>
+                <span>📞 08414 - 252313</span>
+                <span class="divider">|</span>
+                <span>✉ info@biet.ac.in</span>
+                <span class="divider">|</span>
+                <!-- Fixed <bold> to <b> -->
+                <span>TS EAPCET / ECET / ICET :<b>BIET</b></span>
+                <span class="divider">|</span>
+                <span>TS PGECET :<b>BIET1</b></span>
+            </div>
+            <div class="utility-right">
+                <a href="admissions.html" class="btn-utility">Admissions Open</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Main Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="assets/images/biet_logo.png" alt="BIET Crest" class="crest-logo">
+                <div class="logo-text">
+                    BHARAT <span class="logo-subtext">Institute of Engineering and Technology</span>
+                </div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+                <li><a href="departments.html" class="nav-link">Departments</a></li>
+                <li><a href="placements.html" class="nav-link">Placements</a></li>
+                <li><a href="contact.html" class="nav-link" style="color: var(--brand-primary);">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 3. Header -->
+    <header class="page-header">
+        <h1 class="display-title reveal">Get in Touch.</h1>
+        <p class="subtitle reveal delay-1" style="max-width: 600px; margin: 15px auto 0 auto; font-size: 1.05rem;">
+            We are here to answer your questions regarding admissions, academics, and campus visits.
+        </p>
+    </header>
+
+    <!-- 4. Contact Container -->
+    <main class="contact-container">
+        
+        <!-- Left: Official Details -->
+        <div class="contact-info-card reveal">
+            <h3>Contact Information</h3>
+            
+            <div class="contact-item">
+                <h4>Campus Address</h4>
+                <p>Bharat Institute of Engineering and Technology<br>Mangalpalle, Ibrahimpatnam, Hyderabad, Telangana - 501510</p>
+            </div>
+
+            <div class="contact-item">
+                <h4>Phone Helplines</h4>
+                <p>Office: 08414 - 252313<br>Admissions Cell: +91 98765 43210</p>
+            </div>
+
+            <div class="contact-item">
+                <h4>Email Inquiries</h4>
+                <p>General: info@biet.ac.in<br>Placements: placements@biet.ac.in</p>
+            </div>
+
+            <div class="contact-item">
+                <h4>Institution Codes</h4>
+                <p>TS EAPCET / ECET / ICET: <b>BIET</b><br>TS PGECET: <b>BIET1</b></p>
+            </div>
+        </div>
+
+        <!-- Right: Interactive Message Form -->
+        <div class="contact-form-card reveal delay-1">
+            <h3>Send Us a Message</h3>
+            <form onsubmit="event.preventDefault(); alert('Your message has been successfully sent to the BIET administrative desk.');">
+                
+                <div class="form-group">
+                    <label for="cname">Your Name</label>
+                    <input type="text" id="cname" class="form-control" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="cemail">Email Address</label>
+                    <input type="email" id="cemail" class="form-control" placeholder="name@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="csubject">Subject</label>
+                    <input type="text" id="csubject" class="form-control" placeholder="e.g. Admission Inquiry" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="cmessage">Message</label>
+                    <textarea id="cmessage" class="form-control" placeholder="Type your message here..." required></textarea>
+                </div>
+
+                <button type="submit" class="form-submit-btn">Send Message</button>
+            </form>
+        </div>
+
+    </main>
+
+    <footer class="premium-footer">
+    <div class="footer-container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2 class="footer-logo">BIET<span>.</span></h2>
+                <p class="footer-desc">Empowering the next generation of engineers, innovators, and leaders through autonomous academic rigor and research.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Academics</h3>
+                <ul>
+                    <li><a href="departments.html">Computer Science</a></li>
+                    <li><a href="departments.html">Electronics</a></li>
+                    <li><a href="departments.html">Electrical & Mech</a></li>
+                    <li><a href="examinations.html">Exam Regulations</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About BIET</a></li>
+                    <li><a href="admissions.html">Admissions Portal</a></li>
+                    <li><a href="placements.html">Placement Records</a></li>
+                    <li><a href="contact.html">Campus Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li>Location: Mangalpalle, Ibrahimpatnam, Hyderabad - 501510</li>
+                    <li>Phone: 08414 - 252313</li>
+                    <li>Email: info@biet.ac.in</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bharat Institute of Engineering and Technology. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+    <!-- Script for Scroll Animations -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

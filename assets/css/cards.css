@@ -1,0 +1,17 @@
+/* assets/css/cards.css */
+.stats-section { background-color: var(--bg-secondary); }
+.container { max-width: var(--max-width); margin: 0 auto; padding: var(--section-padding); }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; }
+
+.premium-card {
+    background-color: var(--bg-primary);
+    border-radius: var(--radius-lg); padding: 48px 32px; text-align: center;
+    border: var(--glass-border); box-shadow: var(--shadow-sm);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.4s ease;
+}
+.premium-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+
+.stat-number { font-size: 4.5rem; color: var(--brand-primary); margin-bottom: 8px; line-height: 1; }
+.stat-number .highlight { font-size: 2rem; color: var(--text-dark); margin-left: 4px; }
+.stat-number .currency { font-size: 3rem; color: var(--text-dark); margin-right: 4px; }
+.stat-label { font-size: 1.125rem; color: var(--text-dark); font-weight: 600; }

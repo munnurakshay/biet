@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placements & Career Center | BIET</title>
+    
+    <!-- Core CSS Files -->
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/typography.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    
+    <!-- Component CSS Files -->
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    
+    <style>
+        /* Page Header Specifics */
+        .page-header {
+            padding: 160px 24px 80px 24px;
+            background: linear-gradient(to bottom, #f1f5f9, #ffffff);
+            text-align: center;
+        }
+        
+        .dashboard-container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 40px 24px 100px 24px;
+        }
+
+        /* Modern Dashboard KPI Grid */
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+            margin-bottom: 60px;
+        }
+
+        .kpi-card {
+            background-color: var(--bg-secondary);
+            border: var(--glass-border);
+            border-radius: var(--radius-md);
+            padding: 36px;
+            box-shadow: var(--shadow-sm);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .kpi-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .kpi-value {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--brand-primary);
+            margin-bottom: 8px;
+            line-height: 1;
+        }
+
+        .kpi-label {
+            font-size: 1rem;
+            color: var(--text-light);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Analytics Section Box */
+        .analytics-box {
+            background-color: var(--bg-secondary);
+            border: var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 50px;
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 60px;
+        }
+
+        .analytics-box h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        /* Fix: Scale down the giant header title */
+        .page-header .display-title {
+            font-size: clamp(2rem, 4vw, 3rem) !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Utility Top Bar -->
+    <div class="top-utility-bar">
+        <div class="utility-container">
+            <div class="utility-left">
+                <span>Admission 2026-27</span>
+                <span class="divider">|</span>
+                <span>📞 08414 - 252313</span>
+                <span class="divider">|</span>
+                <span>✉ info@biet.ac.in</span>
+                <span class="divider">|</span>
+                <!-- Fixed <bold> to <b> -->
+                <span>TS EAPCET / ECET / ICET :<b>BIET</b></span>
+                <span class="divider">|</span>
+                <span>TS PGECET :<b>BIET1</b></span>
+            </div>
+            <div class="utility-right">
+                <a href="payments.html" class="btn-utility">PAY FEES ONLINE</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Clean Main Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="assets/images/biet_logo.png" alt="BIET Crest" class="crest-logo">
+                <div class="logo-text">
+                    BHARAT <span class="logo-subtext">Institute of Engineering and Technology</span>
+                </div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+                <li><a href="departments.html" class="nav-link">Departments</a></li>
+                <li><a href="placements.html" class="nav-link" style="color: var(--brand-primary);">Placements</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 3. Page Header -->
+    <header class="page-header">
+        <h1 class="display-title reveal" style="font-size: clamp(2.5rem, 6vw, 4rem);">Career & Placements.</h1>
+        <p class="subtitle reveal delay-1" style="max-width: 700px; margin: 20px auto 0 auto;">
+            Connecting elite engineering talent with global technology leaders and top-tier multinational corporations.
+        </p>
+    </header>
+
+    <!-- 4. Dashboard Metrics -->
+    <main class="dashboard-container">
+        
+        <!-- KPI Row -->
+        <div class="kpi-grid">
+            <div class="kpi-card reveal">
+                <div class="kpi-value">95%</div>
+                <div class="kpi-label">Overall Placement Rate</div>
+            </div>
+            <div class="kpi-card reveal delay-1">
+                <div class="kpi-value">₹15 LPA</div>
+                <div class="kpi-label">Highest Package Offered</div>
+            </div>
+            <div class="kpi-card reveal delay-2">
+                <div class="kpi-value">₹5.5 LPA</div>
+                <div class="kpi-label">Average Package</div>
+            </div>
+            <div class="kpi-card reveal delay-3">
+                <div class="kpi-value">150+</div>
+                <div class="kpi-label">Global Recruiting Partners</div>
+            </div>
+        </div>
+
+        <!-- Analytics Overview Box -->
+        <div class="analytics-box reveal">
+            <h3>The Career Development Ecosystem</h3>
+            <p style="margin-bottom: 20px; line-height: 1.8;">
+                At BIET, our Training and Placement Cell works year-round to bridge the gap between academia and industry requirements. We conduct intensive coding bootcamps, mock technical interviews, aptitude assessments, and leadership workshops starting from the second year of undergraduate study.
+            </p>
+            <p style="line-height: 1.8;">
+                Our core recruiters span across diverse technology domains including Artificial Intelligence, Cloud Computing, Full-Stack Software Engineering, VLSI Design, and Core Infrastructure.
+            </p>
+        </div>
+
+    </main>
+
+    <!-- 5. Premium Footer -->
+    <footer class="premium-footer">
+    <div class="footer-container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2 class="footer-logo">BIET<span>.</span></h2>
+                <p class="footer-desc">Empowering the next generation of engineers, innovators, and leaders through autonomous academic rigor and research.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Academics</h3>
+                <ul>
+                    <li><a href="departments.html">Computer Science</a></li>
+                    <li><a href="departments.html">Electronics</a></li>
+                    <li><a href="departments.html">Electrical & Mech</a></li>
+                    <li><a href="examinations.html">Exam Regulations</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About BIET</a></li>
+                    <li><a href="admissions.html">Admissions Portal</a></li>
+                    <li><a href="placements.html">Placement Records</a></li>
+                    <li><a href="contact.html">Campus Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li>Location: Mangalpalle, Ibrahimpatnam, Hyderabad - 501510</li>
+                    <li>Phone: 08414 - 252313</li>
+                    <li>Email: info@biet.ac.in</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bharat Institute of Engineering and Technology. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+    <!-- Script for Scroll Animations -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

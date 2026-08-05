@@ -1,0 +1,23 @@
+.accreditations-section {
+    background-color: var(--bg-secondary);
+    padding: 60px 24px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+.accreditation-title {
+    font-size: 0.85rem; font-weight: 700;
+    color: var(--text-light);
+    letter-spacing: 2px; text-transform: uppercase; margin-bottom: 30px;
+}
+.logo-track {
+    display: flex; flex-wrap: wrap; justify-content: center; align-items: center;
+    gap: 60px; max-width: var(--max-width); margin: 0 auto;
+}
+.accreditation-logo {
+    height: 70px; width: auto;
+    filter: grayscale(100%) opacity(50%);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer;
+}
+.accreditation-logo:hover {
+    filter: grayscale(0%) opacity(100%); transform: scale(1.05);
+}

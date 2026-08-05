@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About BIET | Comprehensive Institutional Overview</title>
+    
+    <!-- Core CSS Files -->
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/typography.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    
+    <!-- Component CSS Files -->
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    
+    <style>
+        .page-header {
+            padding: 160px 24px 60px 24px;
+            background: linear-gradient(to bottom, #f1f5f9, #ffffff);
+            text-align: center;
+        }
+
+        .about-container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 40px 24px 100px 24px;
+        }
+
+        /* Section Block Cards */
+        .info-section-block {
+            background-color: var(--bg-secondary);
+            border: var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 50px;
+            margin-bottom: 50px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .info-section-block h2 {
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--brand-primary);
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+
+        .info-section-block p, .info-section-block li {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: var(--text-medium);
+            margin-bottom: 12px;
+        }
+
+        .info-section-block ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            margin-top: 15px;
+        }
+
+        /* Grid for Cards inside sections */
+        .sub-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 30px;
+        }
+
+        .sub-card {
+            background-color: #ffffff;
+            border: 1px solid rgba(0,0,0,0.06);
+            border-radius: var(--radius-md);
+            padding: 30px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .sub-card h4 {
+            color: var(--brand-primary);
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .director-profile {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+            margin-top: 25px;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: var(--radius-md);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        /* Fix: Scale down the giant header title */
+        .page-header .display-title {
+            font-size: clamp(2rem, 4vw, 3rem) !important;
+        }
+
+        @media (max-width: 768px) {
+            .director-profile {
+                flex-direction: column;
+            }
+        }
+
+        .director-img {
+            width: 140px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid var(--brand-primary);
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Utility Top Bar -->
+    <div class="top-utility-bar">
+        <div class="utility-container">
+            <div class="utility-left">
+                <span>Admission 2026-27</span>
+                <span class="divider">|</span>
+                <span>📞 08414 - 252313</span>
+                <span class="divider">|</span>
+                <span>✉ info@biet.ac.in</span>
+                <span class="divider">|</span>
+                <!-- Fixed <bold> to <b> -->
+                <span>TS EAPCET / ECET / ICET :<b>BIET</b></span>
+                <span class="divider">|</span>
+                <span>TS PGECET :<b>BIET1</b></span>
+            </div>
+            <div class="utility-right">
+                <a href="admissions.html" class="btn-utility">Admissions Open</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Main Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="assets/images/biet_logo.png" alt="BIET Crest" class="crest-logo">
+                <div class="logo-text">
+                    BHARAT <span class="logo-subtext">Institute of Engineering and Technology</span>
+                </div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="about.html" class="nav-link" style="color: var(--brand-primary);">About Us</a></li>
+                <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+                <li><a href="departments.html" class="nav-link">Departments</a></li>
+                <li><a href="placements.html" class="nav-link">Placements</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 3. Header -->
+    <header class="page-header">
+        <h1 class="display-title reveal">Institutional Profile & Framework.</h1>
+        <p class="subtitle reveal delay-1" style="max-width: 700px; margin: 20px auto 0 auto;">
+            Explore the official governance, strategic framework, management structures, and academic policies of BIET.
+        </p>
+    </header>
+
+    <!-- 4. Comprehensive Info Container -->
+    <main class="about-container">
+        
+        <!-- Vision and Mission -->
+        <section id="vision-mission" class="info-section-block reveal">
+            <h2>Vision and Mission</h2>
+            <p><b>Vision:</b> To achieve autonomous and university status, spreading universal education by inculcating discipline, character, and technical capability into young minds to mould them into enlightened global citizens.</p>
+            <p style="margin-top: 15px;"><b>Mission:</b> To impart high-quality, comprehensive education supported by advanced technologies in a conducive ambiance, empowering students to work wisely, creatively, and effectively for the betterment of society.</p>
+        </section>
+
+        <!-- Objectives -->
+        <section id="objectives" class="info-section-block reveal">
+            <h2>Objectives</h2>
+            <ul>
+                <li>To produce technically competent, quality-conscious engineers.</li>
+                <li>To develop a functionally suitable and conducive environment for students and staff for academic excellence.</li>
+                <li>To scale individual departments into recognized Centres of Excellence.</li>
+                <li>To implement effective and efficient Teaching–Learning practices.</li>
+                <li>To strengthen Industry-Institute Interaction (III) for career guidance and personality growth.</li>
+                <li>To strengthen Consultancy, R&D, and Entrepreneurship Development Cells.</li>
+            </ul>
+        </section>
+
+        <!-- Management & Organisation Chart -->
+        <section id="management" class="info-section-block reveal">
+            <h2>Management & Governance</h2>
+            <p>BIET is governed by structured administrative layers ensuring transparency and accountability:</p>
+            <div class="sub-grid">
+                <div class="sub-card">
+                    <h4>Governing Body</h4>
+                    <p>Reviews academic plans, evaluates curriculum modifications, approves faculty selections, and monitors institutional progress.</p>
+                </div>
+                <div class="sub-card">
+                    <h4>Principal</h4>
+                    <p>Acts as the functional head of the college overseeing daily academic delivery, examination frameworks, and administrative execution.</p>
+                </div>
+                <div class="sub-card">
+                    <h4>Deans & Admin Councils</h4>
+                    <p>Deans of Academics and Administration regulate departmental workflows, teacher diaries, attendance audits, and infrastructure management.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message from Director R&D -->
+        <section id="director-rnd-msg" class="info-section-block reveal">
+            <h2>Message from Director R&D</h2>
+            <p><i>"I heartily welcome you to Bharat Institutions, a Temple of Higher Learning. Our portal provides complete insight into our academic curricula, advanced research clusters, and professional development programs."</i></p>
+            <p style="margin-top: 10px; font-weight: 600; color: var(--brand-primary);">- Prof. G. Kumaraswamy Rao, Director (R&D) (Former Director & O.S. of DLRL, Ministry of Defence)</p>
+        </section>
+
+        <!-- Eminent Directors -->
+        <section id="directors" class="info-section-block reveal">
+            <h2>Eminent Leadership & Directors</h2>
+            <div class="director-profile">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTZ8lUz5QY-Uqo2Czzd8H9nl7b-yIf-2sKFvrWJKzvvg&s=10g" alt="Prof. G. Kumaraswamy Rao" class="director-img" onerror="this.src='assets/images/biet_logo.png'">
+                <div>
+                    <h4>Prof. G. Kumaraswamy Rao, Director (R&D)</h4>
+                    <p>Former Director of Defence Electronics Research Lab (DLRL). Associated with Dr. A. P. J. Abdul Kalam in the Integrated Guided Missile Program, responsible for missile guidance electronic systems for Trishul, Prithvi, and Akash.</p>
+                </div>
+            </div>
+            <div class="director-profile" style="margin-top: 20px;">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsSOCFh5l5M-8dmrEumdekvlID6-_sYlQE5Jo4kvl5sQ&s=10" alt="Dr. R. Sreehari Rao" class="director-img" onerror="this.src='assets/images/biet_logo.png'">
+                <div>
+                    <h4>Dr. R. Sreehari Rao, Director R&D & Professor</h4>
+                    <p>Eminent scientist with M.Tech from IIT Kharagpur and Ph.D from IIT Madras. Former Chief Controller of R&D for DRDO labs and Vice Chancellor/Chancellor of K.L. University.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- College Level Committees -->
+        <section id="committees" class="info-section-block reveal">
+            <h2>College Level Committees</h2>
+            <p>To ensure smooth operational governance, specialized statutory and non-statutory committees are active across the campus:</p>
+            <ul>
+                <li><b>Internal Quality Assurance Cell (IQAC):</b> Monitors academic audits, mentoring, and infrastructure.</li>
+                <li><b>Anti-Ragging & Discipline Committees:</b> Enforces zero-tolerance standards across campus residential and instructional zones.</li>
+                <li><b>Entrepreneurship Development Cell (EDC):</b> Promotes startup culture, ideation, and venture incubation.</li>
+                <li><b>Women Grievance Cell:</b> Redressal framework addressing safety and equal opportunity guidelines.</li>
+                <li><b>Industry-Institute Interaction Cell:</b> Drives corporate MOUs, student internships, and consultancy projects.</li>
+            </ul>
+        </section>
+
+        <!-- Service Rules, Policies & Procedures -->
+        <section id="policies" class="info-section-block reveal">
+            <h2>Service Rules, Policies & Procedures</h2>
+            <p>BIET maintains transparent standard operating procedures (SOPs) governing faculty recruitment, career advancement schemes (CAS), code of conduct, leave regulations, promotions based on performance appraisals, and research incentive policies aligned strictly with AICTE and JNTUH regulations.</p>
+        </section>
+
+        <!-- Institutional Development Plan (Strategic Plan) -->
+        <section id="idp" class="info-section-block reveal">
+            <h2>Institutional Development Plan (Strategic Plan)</h2>
+            <p>The institutional strategic perspective plan maps out phased enhancements across curriculum delivery, deployment of e-learning solutions, digital library expansions, increasing high-end funded research projects, scaling global placements, and strengthening sustainable green-campus infrastructure.</p>
+        </section>
+
+        <!-- Finance & Expenditure -->
+        <section id="finance" class="info-section-block reveal">
+            <h2>Finance & Expenditure</h2>
+            <p>Financial management at BIET is decentralized through systematic departmental budgeting supervised by the Finance Committee and Administrative Officer. Transparent tracking handles resource allocation for laboratory upgrades, library acquisitions, research grants, faculty development programs, and routine facility maintenance in accordance with statutory auditing norms.</p>
+        </section>
+
+        <!-- Annual Report -->
+        <section id="annual-report" class="info-section-block reveal">
+            <h2>Annual Report</h2>
+            <p>The BIET Annual Report documents comprehensive academic achievements, sports accomplishments, university rank listings, placement statistics, funded R&D milestones, and major technical symposiums conducted during each operational academic cycle.</p>
+        </section>
+
+    </main>
+
+    <footer class="premium-footer">
+    <div class="footer-container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2 class="footer-logo">BIET<span>.</span></h2>
+                <p class="footer-desc">Empowering the next generation of engineers, innovators, and leaders through autonomous academic rigor and research.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Academics</h3>
+                <ul>
+                    <li><a href="departments.html">Computer Science</a></li>
+                    <li><a href="departments.html">Electronics</a></li>
+                    <li><a href="departments.html">Electrical & Mech</a></li>
+                    <li><a href="examinations.html">Exam Regulations</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About BIET</a></li>
+                    <li><a href="admissions.html">Admissions Portal</a></li>
+                    <li><a href="placements.html">Placement Records</a></li>
+                    <li><a href="contact.html">Campus Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li>Location: Mangalpalle, Ibrahimpatnam, Hyderabad - 501510</li>
+                    <li>Phone: 08414 - 252313</li>
+                    <li>Email: info@biet.ac.in</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bharat Institute of Engineering and Technology. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+    <!-- Script for Scroll Animations -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

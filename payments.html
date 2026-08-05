@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Fee Payments | BIET</title>
+    
+    <!-- Core CSS Files -->
+    <link rel="stylesheet" href="assets/css/reset.css">
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/typography.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    
+    <!-- Component CSS Files -->
+    <link rel="stylesheet" href="assets/css/navbar.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    
+    <style>
+        .page-header {
+            padding: 140px 24px 50px 24px;
+            background: linear-gradient(to bottom, #f1f5f9, #ffffff);
+            text-align: center;
+        }
+
+        .page-header .display-title {
+            font-size: clamp(2rem, 4vw, 3rem) !important;
+        }
+
+        .payment-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 24px 100px 24px;
+        }
+
+        .payment-table-card {
+            background-color: var(--bg-secondary);
+            border: var(--glass-border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            margin-top: 30px;
+        }
+
+        .payment-table-header {
+            background-color: var(--brand-primary);
+            color: #ffffff;
+            padding: 20px 30px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .payment-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .payment-table th, .payment-table td {
+            padding: 20px 30px;
+            text-align: left;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+            font-size: 1rem;
+        }
+
+        .payment-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .payment-table td:nth-child(1) {
+            font-weight: 700;
+            color: var(--text-dark);
+            width: 65%;
+        }
+
+        .payment-table td:nth-child(2) {
+            text-align: right;
+        }
+
+        .btn-sbicollect {
+            background-color: var(--brand-primary);
+            color: #ffffff;
+            padding: 10px 24px;
+            border-radius: var(--radius-pill);
+            font-weight: 700;
+            font-size: 0.9rem;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 12px rgba(140, 21, 21, 0.2);
+        }
+
+        .btn-sbicollect:hover {
+            background-color: var(--brand-secondary);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(140, 21, 21, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Utility Top Bar -->
+    <div class="top-utility-bar">
+        <div class="utility-container">
+            <div class="utility-left">
+                <span>Admission 2026-27</span>
+                <span class="divider">|</span>
+                <span>📞 08414 - 252313</span>
+                <span class="divider">|</span>
+                <span>✉ info@biet.ac.in</span>
+                <span class="divider">|</span>
+                <!-- Fixed <bold> to <b> -->
+                <span>TS EAPCET / ECET / ICET :<b>BIET</b></span>
+                <span class="divider">|</span>
+                <span>TS PGECET :<b>BIET1</b></span>
+            </div>
+            <div class="utility-right">
+                <a href="admissions.html" class="btn-utility">Admissions Open</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Main Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="assets/images/biet_logo.png" alt="BIET Crest" class="crest-logo">
+                <div class="logo-text">
+                    BHARAT <span class="logo-subtext">Institute of Engineering and Technology</span>
+                </div>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="about.html" class="nav-link" style="color: var(--brand-primary);">About Us</a></li>
+                <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+                <li><a href="departments.html" class="nav-link">Departments</a></li>
+                <li><a href="placements.html" class="nav-link">Placements</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 3. Header -->
+    <header class="page-header">
+        <h1 class="display-title reveal">BIET Online Fee Payments.</h1>
+        <p class="subtitle reveal delay-1" style="max-width: 700px; margin: 15px auto 0 auto; font-size: 1.05rem;">
+            Access official State Bank of India (SBI) Collect payment gateways for tuition and transportation fees.
+        </p>
+    </header>
+
+    <!-- 4. Payment Container -->
+    <main class="payment-container">
+        
+        <div class="payment-table-card reveal">
+            <div class="payment-table-header">
+                BIET ONLINE FEE PAYMENT LINKS
+            </div>
+            <table class="payment-table">
+                <tr>
+                    <td>BIET FEE PAYMENT</td>
+                    <td><a href="https://onlinesbi.sbi.bank.in/sbicollect/icollecthome.htm?corpID=437841" target="_blank" class="btn-sbicollect">Click Here</a></td>
+                </tr>
+                <tr>
+                    <td>BIET TRANSPORTATION FEE PAYMENT</td>
+                    <td><a href="https://onlinesbi.sbi.bank.in/sbicollect/icollecthome.htm?corpID=437839" target="_blank" class="btn-sbicollect">Click Here</a></td>
+                </tr>
+            </table>
+        </div>
+
+    </main>
+
+    <!-- 5. Footer -->
+    <footer class="premium-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2 class="footer-logo">BIET<span>.</span></h2>
+                    <p class="footer-desc">Empowering the next generation of engineers, innovators, and leaders through autonomous academic rigor and research.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Academics</h3>
+                    <ul>
+                        <li><a href="departments.html">Computer Science</a></li>
+                        <li><a href="departments.html">Electronics</a></li>
+                        <li><a href="departments.html">Electrical & Mech</a></li>
+                        <li><a href="examinations.html">Exam Regulations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About BIET</a></li>
+                        <li><a href="admissions.html">Admissions Portal</a></li>
+                        <li><a href="placements.html">Placement Records</a></li>
+                        <li><a href="contact.html">Campus Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>Location: Mangalpalle, Ibrahimpatnam, Hyderabad - 501510</li>
+                        <li>Phone: 08414 - 252313</li>
+                        <li>Email: info@biet.ac.in</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bharat Institute of Engineering and Technology. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script for Scroll Animations -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
